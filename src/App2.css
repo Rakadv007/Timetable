@@ -1,0 +1,24 @@
+.timetable {
+    width: 85%;
+    border-color: rgb(181, 114, 0);
+    margin: auto;
+    border-style: solid;
+    border-spacing: 15px;
+    background-color: blanchedalmond;
+    color: black;
+    
+}
+
+.tablehead {
+    background-color: rgba(147, 93, 0, 0.57);
+    color: rgb(0, 0, 0);
+    padding: 10px;
+    
+}
+
+.container {
+    font-family: sans-serif;
+    text-align: center;
+    background-color: rgb(80, 44, 0);
+    
+}
